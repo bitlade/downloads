@@ -1,0 +1,25 @@
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <h2 class="oe_slogan">Bitlade: crypto payments for Odoo</h2>
+    <h3 class="oe_slogan">USDT, USDC, BTC, ETH, SOL and LTC on 8 networks, paid straight to your wallet</h3>
+    <div class="oe_span12">
+      <p>Bitlade adds a crypto payment provider to Odoo eCommerce, invoices and sales orders. Your customer picks a coin on the hosted Bitlade checkout and pays; the Odoo transaction is confirmed automatically when the payment is confirmed on-chain.</p>
+      <ul>
+        <li>Non-custodial: every payment is sent on-chain straight to your own wallet. Bitlade never holds your money.</li>
+        <li>8 networks: Bitcoin, Litecoin, Solana, Ethereum, BNB Chain, Polygon, Base, Arbitrum.</li>
+        <li>0.8% per payment (minimum fee $0.25), no monthly fee, no KYC to start. Details: <a href="https://bitlade.com/pricing">bitlade.com/pricing</a>.</li>
+        <li>Price locked for 15 minutes at checkout; overpayments and late payments are refunded to the customer.</li>
+        <li>Signed webhooks, checked again against the Bitlade API; an order can never be paid twice.</li>
+        <li>Test mode with simulated payments, no real money.</li>
+      </ul>
+      <h3>Setup</h3>
+      <ol>
+        <li>Install the module and open Accounting (or Website) &gt; Configuration &gt; Payment Providers &gt; Bitlade.</li>
+        <li>Create an API key and a webhook secret in the Bitlade console (free account at <a href="https://bitlade.com">bitlade.com</a>) and paste them.</li>
+        <li>Add the webhook URL <code>https://YOUR-ODOO/payment/bitlade/webhook</code> in the Bitlade console.</li>
+        <li>Use Test Mode with a tp_test_ key first, then Enabled with a tp_live_ key.</li>
+      </ol>
+      <p>Docs: <a href="https://docs.bitlade.com">docs.bitlade.com</a> · Support: support@bitlade.com</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,17 @@
+GNU LESSER GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Bitlade Pay for Odoo (payment_bitlade)
+Copyright (c) 2026 Bitlade (https://bitlade.com)
+
+This module is free software: you can redistribute it and/or modify it under the terms of the
+GNU Lesser General Public License as published by the Free Software Foundation, version 3.
+
+This module is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+Lesser General Public License for more details.
+
+The full text of the licence is at https://www.gnu.org/licenses/lgpl-3.0.txt
+
+The structure of this module follows the payment provider modules shipped with Odoo (for example
+payment_mollie), which are also LGPL-3 and Copyright Odoo S.A.
