@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+	<update>
+		<name>VM Payment - Pay with Bitlade</name>
+		<description>Bitlade crypto payments for VirtueMart</description>
+		<element>bitlade</element>
+		<type>plugin</type>
+		<folder>vmpayment</folder>
+		<client>site</client>
+		<version>0.2.2</version>
+		<infourl title="Bitlade">https://bitlade.com</infourl>
+		<downloads>
+			<downloadurl type="full" format="zip">https://github.com/bitlade/downloads/raw/main/virtuemart/plg_vmpayment_bitlade-0.2.2.zip</downloadurl>
+		</downloads>
+		<sha256>ff5a4493377905b50301d0d1955b8199c24bde9085c847741fd000859f5b6d73</sha256>
+		<maintainer>Bitlade</maintainer>
+		<maintainerurl>https://bitlade.com</maintainerurl>
+		<targetplatform name="joomla" version="(4|5)\..*"/>
+		<php_minimum>8.1</php_minimum>
+	</update>
+</updates>
