@@ -7,12 +7,12 @@
 		<type>plugin</type>
 		<folder>vmpayment</folder>
 		<client>site</client>
-		<version>0.2.2</version>
+		<version>0.2.3</version>
 		<infourl title="Bitlade">https://bitlade.com</infourl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/bitlade/downloads/raw/main/virtuemart/plg_vmpayment_bitlade-0.2.2.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/bitlade/downloads/raw/main/virtuemart/plg_vmpayment_bitlade-0.2.3.zip</downloadurl>
 		</downloads>
-		<sha256>ff5a4493377905b50301d0d1955b8199c24bde9085c847741fd000859f5b6d73</sha256>
+		<sha256>fed58b58ce80f2938478816c8c76144da05f456cd23f1b8bab39e75370d7802f</sha256>
 		<maintainer>Bitlade</maintainer>
 		<maintainerurl>https://bitlade.com</maintainerurl>
 		<targetplatform name="joomla" version="(4|5)\..*"/>
