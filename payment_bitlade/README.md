@@ -19,13 +19,13 @@ Keys are visible to administrators only. Odoo stores the amount in the currency 
 | Bitlade invoice | Odoo transaction |
 |---|---|
 | pending, confirming | Pending |
-| paid, overpaid | Done. Bitlade refunds any extra to the customer |
+| paid, overpaid | Done. For an overpayment a refund case opens and the merchant decides |
 | underpaid | Error: held for review in the Bitlade console |
 | expired, canceled | Canceled. The customer can pay again |
 
 `paid` already includes small underpayments you allowed in the Bitlade console (up to 5%). Every webhook is checked for a valid `Bitlade-Signature` (5 minute window) and then the invoice is read again from the Bitlade API with your key: its status, currency and amount decide, not the webhook body. Test and live never mix. A duplicate or out-of-order webhook cannot pay an order twice or reopen a finished one.
 
-Refunds of overpayments and late payments are handled by Bitlade, not from Odoo.
+If a customer pays too much or too late, a refund case opens in the Bitlade console and the merchant decides. This is handled in Bitlade, not in Odoo.
 
 ## Uninstall
 
